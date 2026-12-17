@@ -7,7 +7,7 @@ interface
 uses
   Classes, SysUtils, Forms, Controls, Graphics, Dialogs, ActnList, StdActns,
   Menus, ExtCtrls, ComCtrls, StdCtrls, Buttons, SpinEx, DateTimePicker,
-  UnitDocId, Clipbrd, DateUtils;
+  UnitDocId, Clipbrd, DateUtils, PlatformHelper;
 
 type
 
@@ -65,6 +65,7 @@ type
     procedure FileConstructExecute(Sender: TObject);
     procedure FileParseExecute(Sender: TObject);
     procedure FileResetExecute(Sender: TObject);
+    procedure FormCreate(Sender: TObject);
     procedure FormDestroy(Sender: TObject);
     procedure HelpAboutExecute(Sender: TObject);
   private
@@ -98,7 +99,7 @@ var
   Message: string;
 begin
   Message:='Doc ID Decoder' + LineEnding +
-  'Version 1.0' + LineEnding +
+  'Version 2.0' + LineEnding +
   'Created by Noah Wood';
   ShowMessage(Message);
 end;
@@ -140,6 +141,12 @@ begin
   DocumentIdEdit.Clear;
   DocumentIdEdit.SetFocus;
   RaiseStatus('Ready');
+end;
+
+procedure TFormMain.FormCreate(Sender: TObject);
+begin
+  AdaptFeatures;
+  AdaptMenus;
 end;
 
 procedure TFormMain.FileConstructExecute(Sender: TObject);

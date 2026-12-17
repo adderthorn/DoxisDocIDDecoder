@@ -10,7 +10,7 @@ uses
   athreads,
   {$ENDIF}
   Interfaces, // this includes the LCL widgetset
-  Forms, datetimectrls, lazcontrols, UnitMain, UnitDocId
+  Forms, datetimectrls, lazcontrols, UnitMain, UnitDocId, PlatformHelper
   { you can add units after this };
 
 {$R *.res}

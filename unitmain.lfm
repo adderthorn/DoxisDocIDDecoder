@@ -1201,7 +1201,8 @@ object FormMain: TFormMain
   }
   Menu = MainMenu
   Position = poDefaultPosOnly
-  LCLVersion = '4.6.0.0'
+  LCLVersion = '4.8.0.0'
+  OnCreate = FormCreate
   OnDestroy = FormDestroy
   object DocumentIdEdit: TLabeledEdit
     Left = 16
