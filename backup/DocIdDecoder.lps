@@ -8,6 +8,7 @@
       <Unit>
         <Filename Value="DocIdDecoder.lpr"/>
         <IsPartOfProject Value="True"/>
+        <IsVisibleTab Value="True"/>
         <EditorIndex Value="1"/>
         <CursorPos Y="25"/>
         <UsageCount Value="95"/>
@@ -20,7 +21,6 @@
         <HasResources Value="True"/>
         <ResourceBaseClass Value="Form"/>
         <UnitName Value="UnitMain"/>
-        <IsVisibleTab Value="True"/>
         <CursorPos X="48" Y="10"/>
         <UsageCount Value="95"/>
         <Loaded Value="True"/>
@@ -55,10 +55,6 @@
       </Unit>
     </Units>
     <JumpHistory HistoryIndex="29">
-      <Position>
-        <Filename Value="unitmain.pas"/>
-        <Caret Line="92" Column="24" TopLine="87"/>
-      </Position>
       <Position>
         <Filename Value="unitmain.pas"/>
         <Caret Line="93" Column="21" TopLine="74"/>
@@ -174,6 +170,10 @@
       <Position>
         <Filename Value="unitmain.pas"/>
         <Caret Line="142" Column="27" TopLine="110"/>
+      </Position>
+      <Position>
+        <Filename Value="unitmain.pas"/>
+        <Caret Line="10" Column="48"/>
       </Position>
     </JumpHistory>
     <RunParams>

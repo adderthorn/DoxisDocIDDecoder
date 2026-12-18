@@ -1,7 +1,7 @@
 object FormMain: TFormMain
-  Left = 2320
+  Left = 1538
   Height = 322
-  Top = 392
+  Top = 428
   Width = 423
   Caption = 'Doc ID Utility'
   ClientHeight = 322
@@ -1455,6 +1455,7 @@ object FormMain: TFormMain
       end
       object MenuItemFileExit: TMenuItem
         Action = FileExit
+        ShortCut = 32883
       end
     end
     object MenuItemEdit: TMenuItem

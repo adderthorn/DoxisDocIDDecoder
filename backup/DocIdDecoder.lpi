@@ -98,6 +98,11 @@
         <IsPartOfProject Value="True"/>
         <UnitName Value="UnitDocId"/>
       </Unit>
+      <Unit>
+        <Filename Value="platformhelper.pas"/>
+        <IsPartOfProject Value="True"/>
+        <UnitName Value="PlatformHelper"/>
+      </Unit>
     </Units>
   </ProjectOptions>
   <CompilerOptions>

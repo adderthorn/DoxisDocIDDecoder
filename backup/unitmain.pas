@@ -99,7 +99,7 @@ var
   Message: string;
 begin
   Message:='Doc ID Decoder' + LineEnding +
-  'Version 1.0' + LineEnding +
+  'Version 2.0' + LineEnding +
   'Created by Noah Wood';
   ShowMessage(Message);
 end;

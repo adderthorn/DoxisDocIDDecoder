@@ -10,7 +10,7 @@
         <IsPartOfProject Value="True"/>
         <IsVisibleTab Value="True"/>
         <EditorIndex Value="1"/>
-        <CursorPos Y="25"/>
+        <CursorPos X="43" Y="23"/>
         <UsageCount Value="95"/>
         <Loaded Value="True"/>
       </Unit>
@@ -37,13 +37,6 @@
         <Loaded Value="True"/>
       </Unit>
       <Unit>
-        <Filename Value="C:\lazarus\fpcsrc\rtl\inc\objpas.inc"/>
-        <EditorIndex Value="-1"/>
-        <TopLine Value="308"/>
-        <CursorPos X="27" Y="323"/>
-        <UsageCount Value="3"/>
-      </Unit>
-      <Unit>
         <Filename Value="platformhelper.pas"/>
         <IsPartOfProject Value="True"/>
         <UnitName Value="PlatformHelper"/>
@@ -52,6 +45,13 @@
         <CursorPos X="45" Y="52"/>
         <UsageCount Value="21"/>
         <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="C:\lazarus\fpcsrc\rtl\inc\objpas.inc"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="308"/>
+        <CursorPos X="27" Y="323"/>
+        <UsageCount Value="3"/>
       </Unit>
     </Units>
     <JumpHistory HistoryIndex="29">
