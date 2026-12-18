@@ -19,20 +19,26 @@ uses
 procedure AdaptFeatures;
 begin
   {$IFDEF LCLCocoa}
-  CocoaInt.CocoaIconUse:=true;
+  //CocoaInt.CocoaIconUse:=true;
   {$ENDIF}
 end;
 
 procedure AdaptMenus;
 begin
+  { Application Menu }
+  {$IFDEF Darwin}
+  FormMain.MenuItemApple.Enabled:=True;
+  FormMain.MenuItemApple.Visible:=True;
+  {$ENDIF}
+
   { File Menu }
   FormMain.FileReset.ShortCut:=ShortCut(VK_N, [ssModifier]);
   {$IFDEF Darwin}
   FormMain.FileExit.Enabled:=False;
   FormMain.FileExit.Visible:=False;
   FormMain.Separator3.Visible:=False;
-  FormMain.FileParse.ShortCut:=ShortCut(VK_ENTER, [ssModifier]);
-  FormMain.FileConstruct.ShortCut:=ShortCut(VK_ENTER, [ssModifier, ssShift]);
+  FormMain.FileParse.ShortCut:=ShortCut(VK_RETURN, [ssModifier]);
+  FormMain.FileConstruct.ShortCut:=ShortCut(VK_RETURN, [ssModifier, ssShift]);
   {$ELSE}
   FormMain.FileParse.ShortCut:=ShortCut(VK_F5, []);
   FormMain.FileConstruct.ShortCut:=ShortCut(VK_F5, [ssShift]);

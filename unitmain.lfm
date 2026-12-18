@@ -1,7 +1,7 @@
 object FormMain: TFormMain
-  Left = 1538
+  Left = 988
   Height = 322
-  Top = 428
+  Top = 481
   Width = 423
   Caption = 'Doc ID Utility'
   ClientHeight = 322
@@ -1206,11 +1206,11 @@ object FormMain: TFormMain
   OnDestroy = FormDestroy
   object DocumentIdEdit: TLabeledEdit
     Left = 16
-    Height = 23
+    Height = 21
     Top = 32
     Width = 389
     Anchors = [akTop, akLeft, akRight]
-    EditLabel.Height = 15
+    EditLabel.Height = 16
     EditLabel.Width = 389
     EditLabel.Caption = 'Long-Form Document ID'
     TabOrder = 0
@@ -1229,8 +1229,8 @@ object FormMain: TFormMain
     ChildSizing.ShrinkVertical = crsScaleChilds
     ChildSizing.Layout = cclLeftToRightThenTopToBottom
     ChildSizing.ControlsPerLine = 3
-    ClientHeight = 36
-    ClientWidth = 228
+    ClientHeight = 29
+    ClientWidth = 222
     Columns = 3
     Items.Strings = (
       'Document'
@@ -1242,11 +1242,11 @@ object FormMain: TFormMain
   object DatabaseEdit: TLabeledEdit
     AnchorSideRight.Side = asrBottom
     Left = 16
-    Height = 23
+    Height = 21
     Top = 168
     Width = 389
     Anchors = [akTop, akLeft, akRight]
-    EditLabel.Height = 15
+    EditLabel.Height = 16
     EditLabel.Width = 389
     EditLabel.Caption = 'Database Name'
     TabOrder = 2
@@ -1254,18 +1254,18 @@ object FormMain: TFormMain
   object UUIDEdit: TLabeledEdit
     AnchorSideRight.Side = asrBottom
     Left = 16
-    Height = 23
+    Height = 21
     Top = 216
     Width = 389
     Anchors = [akTop, akLeft, akRight]
-    EditLabel.Height = 15
+    EditLabel.Height = 16
     EditLabel.Width = 389
     EditLabel.Caption = 'UUID'
     TabOrder = 3
   end
   object VersionSpin: TSpinEditEx
     Left = 184
-    Height = 23
+    Height = 21
     Top = 264
     Width = 80
     MaxLength = 0
@@ -1278,9 +1278,9 @@ object FormMain: TFormMain
   end
   object DocumentDatePicker: TDateTimePicker
     Left = 16
-    Height = 23
+    Height = 21
     Top = 264
-    Width = 158
+    Width = 195
     CenturyFrom = 1941
     MaxDate = 2958465
     MinDate = -53780
@@ -1301,16 +1301,16 @@ object FormMain: TFormMain
   end
   object LabelDocumentDate: TLabel
     Left = 16
-    Height = 15
+    Height = 16
     Top = 248
-    Width = 83
+    Width = 94
     Caption = 'Document Date'
   end
   object LabelVersion: TLabel
     Left = 184
-    Height = 15
+    Height = 16
     Top = 248
-    Width = 38
+    Width = 45
     Caption = 'Version'
   end
   object StaticTextError: TStaticText
@@ -1335,8 +1335,8 @@ object FormMain: TFormMain
   end
   object StatusBar: TStatusBar
     Left = 0
-    Height = 23
-    Top = 299
+    Height = 18
+    Top = 304
     Width = 423
     Panels = <    
       item
@@ -1439,6 +1439,15 @@ object FormMain: TFormMain
   object MainMenu: TMainMenu
     Left = 272
     Top = 152
+    object MenuItemApple: TMenuItem
+      Caption = ''
+      Enabled = False
+      Visible = False
+      object MenuItemAppleAbout: TMenuItem
+        Action = HelpAbout
+        Caption = 'About DocID Decoder'
+      end
+    end
     object MenuItemFile: TMenuItem
       Caption = '&File'
       object MenuItemFileParse: TMenuItem

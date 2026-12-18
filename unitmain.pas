@@ -35,6 +35,8 @@ type
     DatabaseEdit: TLabeledEdit;
     LabelDocumentDate: TLabel;
     LabelVersion: TLabel;
+    MenuItemAppleAbout: TMenuItem;
+    MenuItemApple: TMenuItem;
     MenuItemFileReset: TMenuItem;
     MenuItemFileConstruct: TMenuItem;
     MenuItemHelpAbout: TMenuItem;

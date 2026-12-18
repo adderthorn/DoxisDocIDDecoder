@@ -3,12 +3,11 @@
   <ProjectSession>
     <PathDelim Value="\"/>
     <Version Value="12"/>
-    <BuildModes Active="Release"/>
+    <BuildModes Active="ReleaseDarwinAARCH64"/>
     <Units>
       <Unit>
         <Filename Value="DocIdDecoder.lpr"/>
         <IsPartOfProject Value="True"/>
-        <IsVisibleTab Value="True"/>
         <EditorIndex Value="1"/>
         <CursorPos X="43" Y="23"/>
         <UsageCount Value="95"/>
@@ -21,7 +20,8 @@
         <HasResources Value="True"/>
         <ResourceBaseClass Value="Form"/>
         <UnitName Value="UnitMain"/>
-        <CursorPos X="48" Y="10"/>
+        <TopLine Value="68"/>
+        <CursorPos X="11" Y="85"/>
         <UsageCount Value="95"/>
         <Loaded Value="True"/>
         <LoadedDesigner Value="True"/>
@@ -40,9 +40,10 @@
         <Filename Value="platformhelper.pas"/>
         <IsPartOfProject Value="True"/>
         <UnitName Value="PlatformHelper"/>
+        <IsVisibleTab Value="True"/>
         <EditorIndex Value="3"/>
-        <TopLine Value="25"/>
-        <CursorPos X="45" Y="52"/>
+        <TopLine Value="4"/>
+        <CursorPos X="33" Y="22"/>
         <UsageCount Value="21"/>
         <Loaded Value="True"/>
       </Unit>
@@ -55,22 +56,6 @@
       </Unit>
     </Units>
     <JumpHistory HistoryIndex="29">
-      <Position>
-        <Filename Value="unitmain.pas"/>
-        <Caret Line="93" Column="21" TopLine="74"/>
-      </Position>
-      <Position>
-        <Filename Value="unitmain.pas"/>
-        <Caret Line="94" Column="21" TopLine="75"/>
-      </Position>
-      <Position>
-        <Filename Value="unitmain.pas"/>
-        <Caret Line="95" Column="21" TopLine="76"/>
-      </Position>
-      <Position>
-        <Filename Value="unitmain.pas"/>
-        <Caret Line="96" Column="21" TopLine="77"/>
-      </Position>
       <Position>
         <Filename Value="unitmain.pas"/>
         <Caret Line="99" Column="20" TopLine="77"/>
@@ -174,6 +159,22 @@
       <Position>
         <Filename Value="unitmain.pas"/>
         <Caret Line="10" Column="48"/>
+      </Position>
+      <Position>
+        <Filename Value="unitmain.pas"/>
+        <Caret Line="83" Column="11" TopLine="66"/>
+      </Position>
+      <Position>
+        <Filename Value="unitmain.pas"/>
+        <Caret Line="84" Column="11" TopLine="67"/>
+      </Position>
+      <Position>
+        <Filename Value="platformhelper.pas"/>
+        <Caret Line="31" Column="39" TopLine="17"/>
+      </Position>
+      <Position>
+        <Filename Value="platformhelper.pas"/>
+        <Caret Line="22" Column="5" TopLine="2"/>
       </Position>
     </JumpHistory>
     <RunParams>
